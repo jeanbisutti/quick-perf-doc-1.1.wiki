@@ -72,13 +72,13 @@ We recommend configuring the following SQL global annotations:
 
 |Annotation                                                                                          |Short description                                              |
 | ---------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-|[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disable same SELECT statements with different parameter values => **_[N+1 select detection]((Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf))_**|
+|[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disables same SELECT statements with different parameter values => **_[N+1 select detection]((Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf))_**|
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                                        | JDBC batching is enabled                                      |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                                      | Max query execution time                                      |
 |[@DisableStatements](./@DisableStatements)                                                          | Disables java.sql.Statement                                   |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)                      | Disables queries without bind variables                       |
-|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                | Disable like with leading wildcard                            |
-|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                                                | Detect database connection leaks                              |
+|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                | Disables like with leading wildcard                            |
+|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                                                | Detects database connection leaks                              |
 
 A _SqlAnnotationBuilder_ class allows you to configure SQL global annotations easily.
 
@@ -304,4 +304,4 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)             | Enables like with leading wildcard     |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
 |[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)   | Enables queries without bind variables |
-|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                                                | Detect database connection leaks                              |
+|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                           | Detects database connection leaks                              |
