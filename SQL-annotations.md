@@ -241,6 +241,7 @@ Several project examples combining Testcontainers and QuickPerf are available [h
        </tr>
        <tr>
             <td> <a href="./@ExpectNoConnectionLeak">@ExpectNoConnectionLeak</a> </td>
+            <td> <a href="./@AnalyzeSql">@AnalyzeSql</a> </td>
        </tr>            
     </tbody>
 </table>
@@ -287,6 +288,7 @@ Several project examples combining Testcontainers and QuickPerf are available [h
 | -----------------------------------------------------------|-----------------------------------------|
 |[@DisplaySql](./@DisplaySql)                                | Displays SQL                             |
 |[@DisplaySqlOfTestMethodBody](./@DisplaySqlOfTestMethodBody)| Displays SQL executed in the test method body|
+| [@AnalyzeSql](./@AnalyzeSql)                               | Builds an analysis of the SQL executed in the test method |
 
 You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnnotations) in debug activity.
 
