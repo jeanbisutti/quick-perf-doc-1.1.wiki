@@ -288,7 +288,6 @@ Several project examples combining Testcontainers and QuickPerf are available [h
 | -----------------------------------------------------------|-----------------------------------------|
 |[@DisplaySql](./@DisplaySql)                                | Displays SQL                             |
 |[@DisplaySqlOfTestMethodBody](./@DisplaySqlOfTestMethodBody)| Displays SQL executed in the test method body|
-| [@AnalyzeSql](./@AnalyzeSql)                               | Builds an analysis of the SQL executed in the test method |
 
 You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnnotations) in debug activity.
 
@@ -306,4 +305,5 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)             | Enables like with leading wildcard     |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
 |[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)   | Enables queries without bind variables |
-|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                           | Detects database connection leaks                              |
+|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                           | Detects database connection leaks      |                 
+|[@AnalyzeSql](./@AnalyzeSql)                               | Builds an analysis of the SQL executed in the test method |
