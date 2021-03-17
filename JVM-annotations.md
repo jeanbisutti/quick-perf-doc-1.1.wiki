@@ -323,6 +323,19 @@ _ProfileJvm_ annotation also displays some JVM profiling data (GC times, heap al
 
 :bulb: [Where to find JDK Mission Control (JMC)?](Where-to-find-JDK-Mission-Control-(JMC))
 
+⚠️ From JDK 16, to see the allocation metrics, you need to enable the _TLAB_ and _outside TLAB_ JFR events. To do this, update the `profile.jfc` file contained into the`jdk_folder\lib\jfr` folder:
+```
+    <event name="jdk.ObjectAllocationInNewTLAB">
+      <setting name="enabled" control="memory-profiling-enabled-medium">true</setting>
+      <setting name="stackTrace">true</setting>
+    </event>
+
+    <event name="jdk.ObjectAllocationOutsideTLAB">
+      <setting name="enabled" control="memory-profiling-enabled-medium">true</setting>
+      <setting name="stackTrace">true</setting>
+    </event>
+```
+
 ### :mag_right: Example
 ```
 [QUICK PERF] JVM was profiled with JDK Flight Recorder (JFR).
