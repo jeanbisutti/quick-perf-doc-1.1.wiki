@@ -1,6 +1,6 @@
  The _ProfileConnection_ annotation profiles the database connection.
  
- The annotation profiles the calls to the _java.sql.Connection_ methods and to the _javax.sql.DataSource.getConnection()_ method.
+ The annotation profiles the calls to the _java.sql.Connection_ methods and the calls to the _javax.sql.DataSource.getConnection()_ method.
 
 See also [@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak).
 
