@@ -305,5 +305,6 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)             | Enables like with leading wildcard     |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
 |[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)   | Enables queries without bind variables |
-|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                           | Detects database connection leaks      |                 
-|[@AnalyzeSql](./@AnalyzeSql)                               | Builds an analysis of the SQL executed in the test method |
+|[@ExpectNoConnectionLeak](./@ExpectNoConnectionLeak)                           | Detects database connection leaks      |     
+|[@ProfileConnection](./@ProfileConnection)                                     | Profiles connection                    |                        
+|[@AnalyzeSql](./@AnalyzeSql)                                                   | Builds an analysis of the SQL executed in the test method |
