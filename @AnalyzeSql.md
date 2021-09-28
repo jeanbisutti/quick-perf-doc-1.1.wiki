@@ -3,7 +3,7 @@ The AnalyzeSql annotation builds an analysis report of the SQL executed during t
 Displayed information is:
 - Number of total JDBC executions,
 - Longest execution time of all JDBC executions,
-- Number of queries for each type (CRUD). Please note that PLSQL like statements will not be displayed.
+- Number of queries for each type (CRUD). Please note that PLSQL like statements will not be counted.
 - Alerts and or hints regarding queries syntax (usage of wildcards in select statements, N + 1 one issue etc ... See
 <a href="https://github.com/quick-perf/doc/wiki/SQL-annotations#configure-global-annotations">Quickperf wiki)</a>
 - Sql queries.
